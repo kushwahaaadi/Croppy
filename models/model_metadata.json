@@ -1,0 +1,154 @@
+{
+  "selected_model": "Random Forest",
+  "selection_criterion": "highest mean cross-validated macro-F1 on training data (baseline excluded)",
+  "test_accuracy": 0.9931818181818182,
+  "test_macro_f1": 0.9931775541531639,
+  "test_weighted_f1": 0.9931775541531639,
+  "baseline_test_accuracy": 0.045454545454545456,
+  "baseline_test_macro_f1": 0.003952569169960474,
+  "most_confused_pairs": [
+    {
+      "count": 1,
+      "actual": "rice",
+      "predicted": "jute"
+    },
+    {
+      "count": 1,
+      "actual": "lentil",
+      "predicted": "mothbeans"
+    },
+    {
+      "count": 1,
+      "actual": "blackgram",
+      "predicted": "maize"
+    }
+  ],
+  "features": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target": "label",
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "training_feature_ranges": {
+    "N": [
+      0.0,
+      140.0
+    ],
+    "P": [
+      5.0,
+      145.0
+    ],
+    "K": [
+      5.0,
+      205.0
+    ],
+    "temperature": [
+      8.825674745,
+      43.67549305
+    ],
+    "humidity": [
+      14.25803981,
+      99.98187601
+    ],
+    "ph": [
+      3.504752314,
+      9.93509073
+    ],
+    "rainfall": [
+      20.21126747,
+      298.5601175
+    ]
+  },
+  "random_seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "n_train": 1760,
+  "n_test": 440,
+  "dataset_file": "Crop_recommendation.csv",
+  "dataset_sha256": "808e1d84a544647f1ab2fdae04f434b1842692d6be09eee18a5c2d43eb78d77c",
+  "data_quality": {
+    "rows_loaded": 2200,
+    "original_dtypes": {
+      "N": "int64",
+      "P": "int64",
+      "K": "int64",
+      "temperature": "float64",
+      "humidity": "float64",
+      "ph": "float64",
+      "rainfall": "float64",
+      "label": "str"
+    },
+    "extra_columns_ignored": [],
+    "non_numeric_cells_set_to_missing": {},
+    "missing_values": {
+      "N": 0,
+      "P": 0,
+      "K": 0,
+      "temperature": 0,
+      "humidity": 0,
+      "ph": 0,
+      "rainfall": 0,
+      "label": 0
+    },
+    "rows_dropped_missing": 0,
+    "rows_after_cleaning": 2200,
+    "duplicate_rows_kept": 0,
+    "rows_outside_sanity_ranges_kept": {},
+    "n_classes": 22,
+    "class_counts": {
+      "apple": 100,
+      "banana": 100,
+      "blackgram": 100,
+      "chickpea": 100,
+      "coconut": 100,
+      "coffee": 100,
+      "cotton": 100,
+      "grapes": 100,
+      "jute": 100,
+      "kidneybeans": 100,
+      "lentil": 100,
+      "maize": 100,
+      "mango": 100,
+      "mothbeans": 100,
+      "mungbean": 100,
+      "muskmelon": 100,
+      "orange": 100,
+      "papaya": 100,
+      "pigeonpeas": 100,
+      "pomegranate": 100,
+      "rice": 100,
+      "watermelon": 100
+    },
+    "class_imbalance_ratio_max_over_min": 1.0
+  },
+  "scikit_learn_version": "1.9.1",
+  "trained_at_utc": "2026-11-20T10:29:18+00:00"
+}

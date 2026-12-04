@@ -1,0 +1,20 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset: check the license/redistribution terms before committing it
+data/*.csv
+
+# Generated artifacts (kept tracked for ready-to-run / Streamlit Cloud deployment)
+# models/*.joblib
+
+# Duplicate root video (app.py uses assets/background.mp4)
+gemini_generated_video_dc4a4cf8.mp4
+
+# Local secrets / OS files
+.env
+.DS_Store
